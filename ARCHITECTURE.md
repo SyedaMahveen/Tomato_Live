@@ -1,7 +1,8 @@
 # Tomato Live architecture
 
 
-<img width="1536" height="1024" alt="Tomato Live System Architecture" src="https://github.com/user-attachments/assets/96fdf5cc-7dbd-47ea-a281-00a04565af98" />
+
+<img width="1536" height="1024" alt="Tomato Live Backend Architecture" src="https://github.com/user-attachments/assets/4cafd669-1b43-43d6-848f-4c8f8693f17d" />
 
 ## System overview
 

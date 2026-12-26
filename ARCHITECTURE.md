@@ -1,5 +1,8 @@
 # Tomato Live architecture
 
+
+<img width="1536" height="1024" alt="Tomato Live System Architecture" src="https://github.com/user-attachments/assets/96fdf5cc-7dbd-47ea-a281-00a04565af98" />
+
 ## System overview
 
 ```mermaid

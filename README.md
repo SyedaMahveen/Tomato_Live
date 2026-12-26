@@ -397,14 +397,21 @@ migrations/   PostgreSQL schema SQL
 README.md     Setup, endpoint and deployment guide
 ARCHITECTURE.md System and data-flow notes
 ```
-
 ## Deployment
 
-Tomato Live is deployed on Railway.
+The Tomato Live API is deployed on Railway.
 
-- **Live API:** https://tomatolive-production-fc3e5707.up.railway.app
-- **API Documentation (Swagger):** https://tomatolive-production-fc3e5707.up.railway.app/docs
-- **Health Check:** https://tomatolive-production-fc3e5707.up.railway.app/health
+- API: https://tomatolive-production-fc3e5707.up.railway.app
+- Swagger Documentation: https://tomatolive-production-fc3e5707.up.railway.app/docs
+- Health Check: https://tomatolive-production-fc3e5707.up.railway.app/health
+
+Services:
+- FastAPI API
+- PostgreSQL
+- Redis
+- Background Dispatch Worker
+
+Production environment variables and secrets are configured in Railway.
 
 ### Deployment Services
 - FastAPI backend

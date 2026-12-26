@@ -35,18 +35,26 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    @model_validator(mode="after")
-    def require_production_secret(self) -> "Settings":
+@model_validator(mode="after")
+def require_production_secret(self) -> "Settings":
         if (
             self.app_env.lower() == "production"
             and self.jwt_secret_key == "development-only-change-this-secret-key"
         ):
-            raise ValueError("Set a private JWT_SECRET_KEY before running in production")
+            raise ValueError(
+                "Set a private JWT_SECRET_KEY before running in production"
+            )
+
         if (
             self.app_env.lower() == "production"
             and self.payment_webhook_secret == "whsec_aiopen_r2_test"
+            and not self.enable_eval_endpoints
         ):
-            raise ValueError("Set a private PAYMENT_WEBHOOK_SECRET before running in production")
+            raise ValueError(
+                "The competition webhook secret requires "
+                "ENABLE_EVAL_ENDPOINTS=true"
+            )
+
         return self
 
 

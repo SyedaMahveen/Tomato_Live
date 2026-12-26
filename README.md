@@ -397,3 +397,24 @@ migrations/   PostgreSQL schema SQL
 README.md     Setup, endpoint and deployment guide
 ARCHITECTURE.md System and data-flow notes
 ```
+
+## Deployment
+
+Tomato Live is deployed on Railway.
+
+- **Live API:** https://tomatolive-production-fc3e5707.up.railway.app
+- **API Documentation (Swagger):** https://tomatolive-production-fc3e5707.up.railway.app/docs
+- **Health Check:** https://tomatolive-production-fc3e5707.up.railway.app/health
+
+### Deployment Services
+- FastAPI backend
+- PostgreSQL database
+- Redis
+- Background dispatch worker
+
+Environment variables and secrets are configured in Railway and are not included in this repository.
+
+## Known Limitations
+
+- The 200-orders and 100-riders load simulation is not implemented.
+- Live LLM-based AI responses require an LLM API configuration. The application includes a data-grounded fallback.
